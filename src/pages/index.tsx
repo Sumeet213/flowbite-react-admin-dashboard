@@ -3,6 +3,7 @@ import { Badge, Dropdown, Table, useTheme } from "flowbite-react";
 import type { FC } from "react";
 import Chart from "react-apexcharts";
 import NavbarSidebarLayout from "../layouts/navbar-sidebar";
+import C1 from '../components/C1';
 
 const DashboardPage: FC = function () {
   return (
@@ -51,6 +52,7 @@ const SalesThisWeek: FC = function () {
       </div>
       <SalesChart />
       <div className="mt-5 flex items-center justify-between border-t border-gray-200 pt-3 dark:border-gray-700 sm:pt-6">
+        <C1 />
         <Datepicker />
         <div className="shrink-0">
           <a
