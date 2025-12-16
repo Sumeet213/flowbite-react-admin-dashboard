@@ -43,7 +43,7 @@ const EcommerceProductsPage: FC = function () {
               </Breadcrumb.Item>
               <Breadcrumb.Item>Products</Breadcrumb.Item>
             </Breadcrumb>
-            <h1 className="text-xl font-semibold text-gray-900 dark:text-white sm:text-2xl">
+            <h1 className="text-xl font-semibold text-gray-900 dark:text-white sm:text-2xl bg-[#ffffff]">
               All products
             </h1>
           </div>

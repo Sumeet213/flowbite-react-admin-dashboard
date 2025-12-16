@@ -24,8 +24,8 @@ const DashboardPage: FC = function () {
 const SalesThisWeek: FC = function () {
   return (
     <div className="rounded-lg bg-white p-4 shadow dark:bg-gray-800 sm:p-6 xl:p-8">
-      <div className="mb-4 flex items-center justify-between">
-        <div className="shrink-0">
+      <div className="mb-4 flex items-center justify-between h-[700px]">
+        <div className="shrink-0 h-[700px]">
           <span className="text-2xl font-bold leading-none text-gray-900 dark:text-white sm:text-3xl">
             $45,385
           </span>
